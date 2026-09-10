@@ -13,7 +13,15 @@ export default function About() {
           MIT
         </a>{" "}
         with a BS in Computer Science &amp; Engineering, and a minor in Latin
-        American Studies. Currently, I am a Software Developer at{" "}
+        American Studies. Currently, I am a Data Engineer at{" "}
+        <a
+          href="https://bellagroup.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Bella Group
+        </a>
+        . Previously, I was a Software Developer at{" "}
         <a
           href="https://akcelita.com/"
           target="_blank"
